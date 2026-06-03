@@ -1,0 +1,9 @@
+Register Number: e0423001
+
+Student Name: ritvik
+
+Backend GitHub Repository URL (Private Repository): https://github.com/ritviklogesh08/finalpcp.git
+
+Frontend GitHub Repository URL (Private Repository): https://github.com/ritviklogesh08/finalpcp-frontend.git
+
+MongoDB Atlas Cluster Name / Database Name: cluster0 / e0423001_db

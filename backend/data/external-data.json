@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "name": "Rahul Verma",
+      "email": "rahul@example.com",
+      "role": "manager",
+      "department": "Product"
+    },
+    {
+      "name": "Asha Patel",
+      "email": "asha@example.com",
+      "role": "developer",
+      "department": "Engineering"
+    },
+    {
+      "name": "Samir Khan",
+      "email": "samir@example.com",
+      "role": "tester",
+      "department": "QA"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Login Redesign",
+      "description": "Update login flow and authentication pages.",
+      "owner": "rahul@example.com",
+      "members": ["asha@example.com", "samir@example.com"],
+      "status": "active",
+      "startDate": "2026-06-01"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Login button not responsive",
+      "description": "The login button sometimes does not respond to clicks.",
+      "projectTitle": "Login Redesign",
+      "reportedBy": "samir@example.com",
+      "assignedTo": "asha@example.com",
+      "priority": "high",
+      "severity": "critical",
+      "status": "open",
+      "dueDate": "2026-06-10"
+    }
+  ]
+}
